@@ -1,17 +1,18 @@
-# 🌍 PrithviSetu - Building a Bridge to a Greener Future
+#  PrithviSetu - Building a Bridge to a Greener Future
 
 A beautiful, animated, and multilingual homepage for the sustainability project PrithviSetu. Built with React, Vite, Tailwind CSS, and Framer Motion.
+Deployed link:https://prithvisetu.vercel.app/
 
-## ✨ Features
+##  Features
 
-- 🎨 **Beautiful UI**: Modern, clean design with earthy green color palette
-- 🌊 **Smooth Animations**: Powered by Framer Motion for delightful user experience
-- 🌐 **Multilingual Support**: English, Hindi, and Marathi translations using i18next
-- 📱 **Fully Responsive**: Mobile-first design that works on all devices
-- ♻️ **Sustainability Focus**: Dedicated sections highlighting environmental impact
-- 🍃 **Interactive Elements**: Animated leaves, floating particles, and hover effects
+- **Beautiful UI**: Modern, clean design with earthy green color palette
+-  **Smooth Animations**: Powered by Framer Motion for delightful user experience
+- **Multilingual Support**: English, Hindi, and Marathi translations using i18next
+-  **Fully Responsive**: Mobile-first design that works on all devices
+- **Sustainability Focus**: Dedicated sections highlighting environmental impact
+- **Interactive Elements**: Animated leaves, floating particles, and hover effects
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
